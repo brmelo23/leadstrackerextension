@@ -1,0 +1,50 @@
+:root {
+    --main-color: #5f9341;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    min-width: 400px;
+    padding: 10px;
+}
+
+input {
+    border: solid 1px var(--main-color);
+    border-radius: 3px;
+    box-sizing: border-box;
+    padding: 10px;
+    width: 100%;
+}
+
+button {
+    background-color: var(--main-color);
+    border: solid 1px var(--main-color);
+    color: white;
+    font-weight: bold;
+    margin-top: 5px;
+    padding: 10px 20px;
+}
+
+.del-btn {
+    background-color: white;
+    /* border: solid 1px var(--main-color); */
+    color: var(--main-color);
+    margin-left: 4px;
+}
+
+ul {
+    list-style: none;
+    margin: 0.3rem 0;
+    padding: 0;
+}
+
+
+li {
+    margin-top: 1rem;
+}
+
+li a {
+    color: var(--main-color);
+}
